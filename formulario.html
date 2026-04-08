@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba de Gay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="H1FORM">¿Qué tan gay eres?</h1>
+    <form id="quizForm">
+        <div class="question">
+            <p>1. ¿Eres del TEC ?</p>
+            <label><input type="radio" name="q1" value="si"> Sí</label>
+            <label><input type="radio" name="q1" value="no"> No</label>
+        </div>
+        <div class="question">
+            <p>2. ¿Churry te suele domar?</p>
+            <label><input type="radio" name="q2" value="si"> Sí</label>
+            <label><input type="radio" name="q2" value="no"> No</label>
+        </div>
+        <div class="question">
+            <p>3. ¿Eres ingeniero industrial?</p>
+            <label><input type="radio" name="q3" value="si"> Sí</label>
+            <label><input type="radio" name="q3" value="no"> No</label>
+        </div>
+        <div class="question">
+            <p>4. ¿Tienes biceps grandes?</p>
+            <label><input type="radio" name="q4" value="si"> Sí</label>
+            <label><input type="radio" name="q4" value="no"> No</label>
+        </div>
+        <div class="question">
+            <p>5. ¿Puedes hacer el mejor SIXSEVEN?</p>
+            <label><input type="radio" name="q5" value="si"> Sí</label>
+            <label><input type="radio" name="q5" value="no"> No</label>
+        </div>
+        <button type="button" onclick="calcularPorcentaje()">Calcular mi porcentaje</button>
+    </form>
+    <div id="resultado" style="display: none;">
+        <h2>Tu nivel de gay es: <span id="porcentaje"></span>%</h2>
+    </div>
+    <script src="formulario.js"></script>
+</body>
+</html>
+</html>
